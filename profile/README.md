@@ -25,11 +25,17 @@ LKW is a **vertical low-code platform for logistics** that sits **above** the ex
 
 ## The platform
 
-| | |
-|---|---|
-| **Process mapping** — map the operation as it is (AS-IS), mark pain points and opportunities, and generate automations from the map with AI. | <img src="assets/process-map.png" alt="Process map" width="420"/> |
-| **Workflow engine** — visual editor with logistics-native nodes (freight calculation, routing, CEP/geocoding, document validation), LLM steps, versioning and an AI copilot that reviews the flow. | <img src="assets/workflow-control-tower.png" alt="Control tower workflow" width="420"/> |
-| **Interface builder** — control towers, forms and dashboards on top of workflow data, for the ops team that runs the day. | <img src="assets/interface-builder.png" alt="Control tower interface" width="420"/> |
+**Process mapping.** Map the operation as it is (AS-IS), mark pain points and opportunities, and generate automations from the map with AI.
+
+<img src="assets/process-map.png" alt="Process map" width="100%"/>
+
+**Workflow engine.** Visual editor with logistics-native nodes (freight calculation, routing, CEP/geocoding, document validation), LLM steps, versioning and an AI copilot that reviews the flow.
+
+<img src="assets/workflow-control-tower.png" alt="Control tower workflow" width="100%"/>
+
+**Interface builder.** Control towers, forms and dashboards on top of workflow data, for the ops team that runs the day.
+
+<img src="assets/interface-builder.png" alt="Control tower interface" width="100%"/>
 
 **AI included.** Cloud plans ship with **Quasar 1**, LKW's managed model, or bring your own key (OpenAI, Anthropic, Google, and others). Self-hosted runs entirely on your infrastructure; your data never leaves.
 
